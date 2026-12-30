@@ -1,0 +1,11 @@
+catalogs/
+testphotos/
+examples/
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+*.log
+SkySolve.exe
